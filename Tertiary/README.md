@@ -1,4 +1,4 @@
-# End-matched Linking Triples
+# Tertiary Chirality
 This folder contains Mathematica procedures to compute the End-matched Linking triple measure for a given set of directed embedded piecewise-linear curves with endpoints.
 
 ## Introduction
