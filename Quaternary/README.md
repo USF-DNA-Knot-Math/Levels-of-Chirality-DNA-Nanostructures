@@ -19,7 +19,7 @@ Let $\overrightarrow{v_{i}}$ be the vector from $x_{i}$ to $x_{i+1}$, and let $\
 
 $r(C)= \frac 1{2\pi}\sum_{i=0}^{k-1} \theta_{i} $.
 
-## Inflection
+## Inflection:
 
 Quaternary chirality accounts  for the accumulation of torsion or rotation index of the curve $C$ with respect to $A(C)$.  The piecewise linear curve connecting the points of $A(C)$ may **locally change 'handedness'**  within the translational unit.
 The _discrete torsion inflection_ of $C$ with respect to $A(C)=(P_1,\ldots,P_k)$ is the number  of sign changes of the sequence $(\text{sgn} T(A_1),\ldots,\text{sgn} T(A_{k-3}))$ where $A_i$ is the $i$-th window of $A(C)$. We denote this number $\iota_{T}(C)$.
