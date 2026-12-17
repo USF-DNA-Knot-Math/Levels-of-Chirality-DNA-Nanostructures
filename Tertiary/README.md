@@ -1,5 +1,5 @@
 # End-matched Linking Triples
-This repository contains Mathematica procedures to compute the End-matched Linking triple measure for a given set of directed embedded piecewise-linear curves with endpoints.
+This folder contains Mathematica procedures to compute the End-matched Linking triple measure for a given set of directed embedded piecewise-linear curves with endpoints.
 
 ## Introduction
 The **EndmatchedLinkingTriples** takes as **input** an **ordered set** of sets of coordinates that describe **piecewise-linear, directed** curves with **endpoints** embedded in **3-space**. The **output** is a **table of end-matched linking triples** for all the curves taken pairwise. The End-matched linking triple is defined as below:
@@ -32,11 +32,3 @@ To compute for **any desired list** of piecewise linear curves:
     **Computelinkingtriplesendmatched[{curve_1, curve_2, ..., curve_n}]**
 
     This will return the **end-matched linking triples for all four end-matchings** and for all the **curves taken pairwise**.
-
-## Citation
-If you use **EndmatchedLinkingTriples** in your research, please cite the following:
-
-N. Jonoska, Y. Ohayon, V. Pham, B. Saini, M. Saito, R. Sha, S. Vecchioni, K. Woloszyn, Levels of Chirality in DNA Nanostructures (to appear) UCNC 2026 proceedings
-
-## Acknowledgements
-This work was supported by NSF grants DMS-2054321, CCF-2505771, and CCF-2107267.
