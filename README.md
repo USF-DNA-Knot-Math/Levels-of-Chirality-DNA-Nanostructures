@@ -35,7 +35,7 @@ To compute for **any desired list** of piecewise linear curves:
 
     This will return the **end-matched linking triples for all four end-matchings** and for all the **curves taken pairwise**.
 
-## Quaternary- Discrete Torsion and Rotation Index
+## Quaternary Chirality- Discrete Torsion and Rotation Index
 
 The **Quaternary Chirality Measures** take as **input** an **ordered** set of coordinates that describe a **piecewise-linear, directed** curve with **endpoints** embedded in **3-space**. The **output** is a **numerical value** such that a **positive** value means **right-handed**, and a **negative** value means **left-handed** quaternary chirality, while a **zero** value means the curve is **planar**.
 
