@@ -1,5 +1,5 @@
 # Levels of Chirality in DNA Nanostructures
-This repository contains Mathematica procedures to compute chirality at Tertiary and Quaternary levels of DNA self-assembly. For the Tertiary level, we have End-matched Linking Triples, and for the Quaternary level we have Discrete Torsion and Rotation Index:
+This repository contains Mathematica procedures to compute chirality at Tertiary and Quaternary levels of DNA self-assembly. For the Tertiary level, we have End-matched Linking Triples, and for the Quaternary level we have Discrete Torsion and Rotation Index.
 
 ## Tertiary Chirality-Endmatched Linking Triples
 This folder contains Mathematica procedures to compute the End-matched Linking triple measure for a given set of directed embedded piecewise-linear curves with endpoints.
